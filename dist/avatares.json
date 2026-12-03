@@ -1,0 +1,114 @@
+[
+  {
+    "id": "tio-do-bigode",
+    "nome": "Tio do Bigode",
+    "caminho": "/avatares/tio-do-bigode.png",
+    "corDestaque": "#FFD60A",
+    "expressao": "Gargalhada contagiante"
+  },
+  {
+    "id": "tia-dos-bobes",
+    "nome": "Tia dos Bobes",
+    "caminho": "/avatares/tia-dos-bobes.png",
+    "corDestaque": "#FF3B9A",
+    "expressao": "Piscadinha cúmplice"
+  },
+  {
+    "id": "vo-estrela",
+    "nome": "Vó Estrela",
+    "caminho": "/avatares/vo-estrela.png",
+    "corDestaque": "#C77DFF",
+    "expressao": "Sorriso brilhante"
+  },
+  {
+    "id": "vo-da-boina",
+    "nome": "Vô da Boina",
+    "caminho": "/avatares/vo-da-boina.png",
+    "corDestaque": "#06D6A0",
+    "expressao": "Sempre animado"
+  },
+  {
+    "id": "prima-do-som",
+    "nome": "Prima do Som",
+    "caminho": "/avatares/prima-do-som.png",
+    "corDestaque": "#C77DFF",
+    "expressao": "No ritmo da festa"
+  },
+  {
+    "id": "primo-do-bone",
+    "nome": "Primo do Boné",
+    "caminho": "/avatares/primo-do-bone.png",
+    "corDestaque": "#00D2D3",
+    "expressao": "Pego de surpresa"
+  },
+  {
+    "id": "rainha-da-festa",
+    "nome": "Rainha da Festa",
+    "caminho": "/avatares/rainha-da-festa.png",
+    "corDestaque": "#FFD60A",
+    "expressao": "Dona da noite"
+  },
+  {
+    "id": "tio-detetive",
+    "nome": "Detetive da Família",
+    "caminho": "/avatares/tio-detetive.png",
+    "corDestaque": "#00D2D3",
+    "expressao": "De olho em tudo"
+  },
+  {
+    "id": "sobrinha-festeira",
+    "nome": "Sobrinha Festeira",
+    "caminho": "/avatares/sobrinha-festeira.png",
+    "corDestaque": "#FF3B9A",
+    "expressao": "Alegria pura"
+  },
+  {
+    "id": "sobrinho-gravatinha",
+    "nome": "Sobrinho Gravatinha",
+    "caminho": "/avatares/sobrinho-gravatinha.png",
+    "corDestaque": "#00D2D3",
+    "expressao": "Sorriso travesso"
+  },
+  {
+    "id": "chef-da-ceia",
+    "nome": "Chef da Ceia",
+    "caminho": "/avatares/chef-da-ceia.png",
+    "corDestaque": "#C77DFF",
+    "expressao": "Mestre da cozinha"
+  },
+  {
+    "id": "tio-da-corneta",
+    "nome": "Tio da Corneta",
+    "caminho": "/avatares/tio-da-corneta.png",
+    "corDestaque": "#FFD60A",
+    "expressao": "Hora da bagunça"
+  },
+  {
+    "id": "mamae-noel",
+    "nome": "Mamãe Noel",
+    "caminho": "/avatares/mamae-noel.png",
+    "corDestaque": "#FF3B9A",
+    "expressao": "Clima natalino"
+  },
+  {
+    "id": "prima-fotografa",
+    "nome": "Prima Fotógrafa",
+    "caminho": "/avatares/prima-fotografa.png",
+    "corDestaque": "#00D2D3",
+    "expressao": "Registrando cada mico"
+  },
+  {
+    "id": "primo-soneca",
+    "nome": "Primo Soneca",
+    "caminho": "/avatares/primo-soneca.png",
+    "corDestaque": "#C77DFF",
+    "expressao": "Dormiu antes da ceia"
+  },
+  {
+    "id": "estrela-da-virada",
+    "nome": "Estrela da Virada",
+    "caminho": "/avatares/estrela-da-virada.png",
+    "corDestaque": "#FFD60A",
+    "expressao": "Contagem regressiva"
+  }
+]
